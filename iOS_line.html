@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linea del tiempo iOS</title>
+  <link rel="stylesheet" href="Style_iOS.css">  
+  <link rel="icon" href="icono.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>  
+  <button class="back-button" onclick="window.location.href='index.html'">
+  ← Volver
+</button>
+   <h1>Línea del Tiempo iOS</h1>
+<div class="carousel-menu">
+  <button class="menu-button" onclick="goToSlide(0)">i15</button>
+  <button class="menu-button" onclick="goToSlide(1)">i16</button>
+  <button class="menu-button" onclick="goToSlide(2)">i17</button>
+  <button class="menu-button" onclick="goToSlide(3)">i18</button>
+  <button class="menu-button" onclick="goToSlide(4)">i26</button>
+</div>
+<div class="carousel-container">
+
+
+  <div class="carousel-wrapper">
+    <div class="carousel" id="carousel1">
+
+      <div class="carousel-item"><img src="i15.png"></div>
+      <div class="carousel-item"><img src="i16.png"></div>
+      <div class="carousel-item"><img src="i17.png"></div>
+      <div class="carousel-item"><img src="i18.png"></div>
+      <div class="carousel-item"><img src="i26.png"></div>
+      
+    </div>
+  </div>
+
+  <button class="nav prev" onclick="moveSlide(-1)">❮</button>
+
+
+  <button class="nav next" onclick="moveSlide(1)">❯</button>
+
+</div>
+
+<script src="scriptiOS.JS"></script>
